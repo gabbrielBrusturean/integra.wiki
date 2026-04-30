@@ -97,7 +97,7 @@ git commit -m "Add event service"
 
 ## 7. Push Your Branch to GitHub
 
-Push your branch to GitHub:
+Initially to push your branch to GitHub:
 
 ```bash
 git push origin <branch-name>
