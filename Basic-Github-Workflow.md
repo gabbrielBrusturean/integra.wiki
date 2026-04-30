@@ -103,7 +103,11 @@ Push your branch to GitHub:
 git push origin <branch-name>
 ```
 
-After this, your branch will be visible on GitHub.
+After this, your branch will be visible on GitHub. And you can use the command:
+
+```bash
+git push
+```
 
 ---
 
